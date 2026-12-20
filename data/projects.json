@@ -1,5 +1,15 @@
 [
   {
+    "id": 10,
+    "title": "Research AI Portal - AI Platform",
+    "description": "For Utrecht University, we built an AI system that answers questions about researchers, their research and collaborations between departments, using data combined from internal UU systems. As Scrum Master, I led the team, ran the sprints and divided the tasks.",
+    "type": "9-Person Project · Scrum Master",
+    "image": "./assets/images/projects/researchaiportal.jpg",
+    "links": {
+      "website": "https://softwareprojecten.sites.uu.nl/2026/09/18/research-ai-portal/"
+    }
+  },
+  {
     "id": 1,
     "title": "GroupStay - Website",
     "description": "A platform that helps non-profit organizations rent out their buildings.",
