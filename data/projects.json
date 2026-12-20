@@ -54,7 +54,7 @@
     "title": "Alien Masters - Game",
     "description": "We build a game in Haskell where you shoot down alien spaceships",
     "type": "Pair Project",
-    "image": "./assets/images/projects/alienmasters.png",
+    "image": "./assets/images/projects/Alienmasters.png",
     "links": {
       "github": "https://github.com/Strike6782/AlienMasters"
     }
